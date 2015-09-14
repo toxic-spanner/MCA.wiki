@@ -6,7 +6,7 @@ There are two types of macros: simple find-replace macros, or macros with argume
 MACRO_NAME macro value;
 ```
 
-During the first pass, the compiler finds all references to macros and replaces them with the macro definition (for information on recursive macros, see [[Recursive Macros]]).
+During the first pass, the compiler finds all references to macros and replaces them with the macro definition (note: for block macros, the macro is not 'expanded' to prevent recursion errors, but is instead hoisted and memorized).
 
 Because of this relaxed method to macro replacing, it is possible to do many interesting things with macros. For example, the following is valid syntax, although will probably break most syntax highlighters:
 
@@ -28,9 +28,6 @@ To define a macro with arguments, we can specify an argument list in brackets af
 ADD_ONE(n) n + 1;
 
 two = ADD_ONE(1);
-
-// becomes:
-two = (n){ return n + 1; }(1)
 
 // becomes:
 two = 1 + 1;
