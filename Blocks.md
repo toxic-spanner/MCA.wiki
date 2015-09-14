@@ -65,6 +65,31 @@ add_one(1, out new_number);
 
 Note: `out` parameters should only be used if multiple return values must be provided. Otherwise, use `return` values.
 
+## Overloads
+
+**MCA** supports 'overloaded' macros. These are block macros with the same name, but a different set of arguments, and can be used to provide default argument values, or slightly different handling for different arguments.
+
+To create an overloaded macro, simply provide the macro multiple times:
+
+```mca
+MY_MACRO(one) {
+   /say one argument!;
+}
+MY_MACRO(one, two) {
+    /say two arguments!;
+}
+MY_MACRO(one, two, three) {
+    /say three arguments!;
+}
+
+MY_MACRO(1, 2);
+MY_MACRO(5, 3, 10);
+
+// becomes:
+/say two arguments!;
+/say three arguments!;
+```
+
 ## Scope access
 
 All blocks have a global scope access - this means that they can only access global variables. They _cannot_ access variables in the parent block, if one exists. As a result, the following code will not work, because `my_value` is not defined inside the block:
