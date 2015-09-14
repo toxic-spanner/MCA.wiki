@@ -54,21 +54,6 @@ n = SAY_AND_ADD(n);
 n = SAY_AND_ADD(n);
 
 // becomes:
-n = 0;
-n = (number) {
-    /say The number is {number};
-    return number + 1;
-}(n);
-n = (number) {
-    /say The number is {number};
-    return number + 1;
-}(n);
-n = (number) {
-    /say The number is {number};
-    return number + 1;
-}(n);
-
-// becomes:
 /say The number is 0;
 /say The number is 1;
 /say The number is 2;
