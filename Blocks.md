@@ -1,6 +1,6 @@
 Blocks are scoped sections of code in **MCA**, to which you can pass arguments. Typically, blocks are used when defining a macro with arguments, however they can also be used to take advantage of the `return` statement or the scoping properties (for more information on the recommended coding style, see [[Style Guide]]).
 
-_Note: statements like `[[if]]`, `[[while]]`, and `[[switch]]` are **not** blocks, and follow different rules to blocks. For more information, see [[Block Statements]]_
+_Note: statements like [`if`](https://github.com/toxic-spanner/MCA/wiki/Block-Statements#if), [`while`](https://github.com/toxic-spanner/MCA/wiki/Block-Statements#while), and [`switch`](https://github.com/toxic-spanner/MCA/wiki/Block-Statements#switch) are **not** blocks, and follow different rules to blocks. For more information, see [[Block Statements]]_
 
 To define a simple block without any arguments, use a set of empty brackets and braces. This block can be placed into a variable, or called instantly:
 
